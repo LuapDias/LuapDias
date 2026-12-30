@@ -1,6 +1,21 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=836FFF&height=70&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=836FFF&size=28&center=true&vCenter=true&width=1000&lines=Olá,+Meu+nome+é+Luana!;Tenho+21+anos.;Sou+uma+Desenvolvedora+Full+Stack.;Aqui+estará+todos+os+meus+futuros+projetos!;Seja+bem-vindo+ao+meu+perfil+do+Github!+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=836FFF&size=22&center=true&vCenter=true&width=700&repeat=false&lines=Olá,+eu+sou+a+Luana+Pereira+Dias!;Faço+Logística+atualmente.;Seja+bem-vindo+ao+meu+GitHub!+:%29)](https://git.io/typing-svg)
+
+Estudante de Logística na Fatec Zona Leste (5º semestre), trabalhando com estoque, inventário e prevenção de perdas em logística farmacêutica. Meu diferencial é juntar a operação do dia a dia com dados e tecnologia.
+
+**O que eu faço:**
+- Controle de estoque, inventário rotativo e acuracidade
+- Gestão de pedidos com falta e interface com Compras
+- Expedição, agendamento de coletas e documentação fiscal
+- Sistemas: Procfit, WMS e TOTVS
+
+**O que eu estudo:**
+- Excel e Power BI para análise de dados
+- Indicadores de logística: acuracidade, giro, cobertura e ruptura
+- Programação: C#, HTML, CSS e JavaScript
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/luanapereiradias)
 
 <h2>
   Linguagens
